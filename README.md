@@ -1,6 +1,6 @@
 # RS. Kartika - Aplikasi Web Layanan Rumah Sakit (Lab Uji Keamanan)
 
-Aplikasi PHP + MariaDB bertema layanan rumah sakit yang **sengaja dibuat rentan** sebagai objek latihan pengujian keamanan, mirip DVWA. **Jangan** dipasang di server yang dapat diakses dari internet.
+Aplikasi PHP + MariaDB bertema layanan rumah sakit yang **sengaja dibuat rentan** sebagai objek latihan pengujian keamanan. **Jangan** dipasang di server yang dapat diakses dari internet.
 
 ## Isi paket
 | Folder / file | Fungsi |
