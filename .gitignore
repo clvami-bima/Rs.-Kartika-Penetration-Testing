@@ -1,0 +1,23 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Runtime uploads and user data
+app/uploads/*
+!app/uploads/.gitkeep
+
+# Logs
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local application configuration
+app/config.local.php
+
+# Private assignment notes
+docs/TUNTUNAN_TUGAS.md
